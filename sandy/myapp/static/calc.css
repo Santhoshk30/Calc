@@ -1,0 +1,41 @@
+body {
+    background-color: lightblue;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+h1 {
+    color: black;
+    font-size: 40px;
+    margin-top: 40px;
+    margin-bottom: 25px;
+}
+.container {
+    background-color: darkblue;
+    width: 300px;
+    margin: 20px auto;
+    padding: 25px 15px;
+    border-radius: 15px;
+    
+}
+#t1 {
+    width: 250px;
+    height: 45px;
+    margin-bottom: 20px;
+    padding: 5px;
+    font-size: 24px;
+    text-align: right;
+    border-radius: 8px;
+    background-color: lightgray;
+    color: violet;
+}
+button {
+    width: 55px;
+    height: 48px;
+    margin: 5px;
+    font-size: 20px;
+    font-weight: bold;
+    color: white;
+    background-color: skyblue;
+   
+}
